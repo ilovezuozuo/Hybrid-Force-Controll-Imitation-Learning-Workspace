@@ -1,0 +1,3 @@
+这是IL的工作空间
+数据采集使用:202512IL_workdir/2025new_Version_collect_all_info_when_cutting.py，指定路径，即可开始采集。rtde通讯，所以不用播放上位机程序。
+做数据集:/a_makedataset.py，需要给干净的图片和csv
